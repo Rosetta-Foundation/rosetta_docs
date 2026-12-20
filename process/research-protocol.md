@@ -125,8 +125,11 @@ Aggregate finding: …
 Verification: citation-integrity checks passed by [agent/human], [date].
 ```
 
-Durable digests under `story/sources/` (or a future `sources/`) are optional
-when the same sources will be cited repeatedly.
+For repeated use, follow the [source digest workflow](source-digest/README.md).
+Public-source readings can live under `story/sources/`; private readings and
+conversation digests stay outside Git. A transcript can establish **what was
+said** without verifying any embedded claim. An assistant's account remains
+W7 for that claim. A new reading never backdates an earlier one.
 
 ---
 

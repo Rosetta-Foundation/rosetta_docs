@@ -18,14 +18,14 @@ specifics. Portable ideas only; not a fork of that corpus.
 
 ## Protocols
 
-| Doc                                                | Question it answers                                                            |
-| -------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`research-protocol.md`](research-protocol.md)     | What evidence do we have, at what source weight, with what citation integrity? |
-| [`epistemic-status.md`](epistemic-status.md)       | How confident are we, and what would change that?                              |
-| [`adversarial-review.md`](adversarial-review.md)   | Does the claim set survive structured challenge (preferably cross-lineage)?    |
-| [`historical-parallel.md`](historical-parallel.md) | Have structurally similar patterns appeared before — including failures?       |
-| [`chronicle-build-charter.md`](chronicle-build-charter.md) | Chronicle implementation doctrine: invariants, GREEN/YELLOW/RED, method, envelope |
-| [`chronicle-v1-readiness-2026-08-28.md`](chronicle-v1-readiness-2026-08-28.md) | Sanitized V1 readiness: first allowlisted export observe + source-graph catalog |
+| Doc                                                                            | Question it answers                                                                |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| [`research-protocol.md`](research-protocol.md)                                 | What evidence do we have, at what source weight, with what citation integrity?     |
+| [`epistemic-status.md`](epistemic-status.md)                                   | How confident are we, and what would change that?                                  |
+| [`adversarial-review.md`](adversarial-review.md)                               | Does the claim set survive structured challenge (preferably cross-lineage)?        |
+| [`historical-parallel.md`](historical-parallel.md)                             | Have structurally similar patterns appeared before — including failures?           |
+| [`chronicle-build-charter.md`](chronicle-build-charter.md)                     | Chronicle implementation doctrine: invariants, GREEN/YELLOW/RED, method, envelope  |
+| [`chronicle-v1-readiness-2026-08-28.md`](chronicle-v1-readiness-2026-08-28.md) | Sanitized V1 readiness: first allowlisted export observe + source-graph catalog    |
 | [`chronicle-v1-readiness-2026-09-06.md`](chronicle-v1-readiness-2026-09-06.md) | Sanitized V1 turn-on closeout: `start`, second source (Cursor JSONL), vault vs git |
 
 ## Claim types (quick reference)
@@ -44,6 +44,8 @@ Full detail in [`epistemic-status.md`](epistemic-status.md):
 
 ## Where this is used today
 
+- [Source digest workflow](source-digest/README.md): reusable book and
+  conversation readings, explicit coverage and a local authoring guard.
 - Story claim inventory: [`../story/CLAIMS-CATALOG.md`](../story/CLAIMS-CATALOG.md)
 - Early-access challenge form: [`.github/ISSUE_TEMPLATE/challenge-claim.yml`](../.github/ISSUE_TEMPLATE/challenge-claim.yml)
 
