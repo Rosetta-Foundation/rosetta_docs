@@ -10,13 +10,13 @@ change, and if it ever turns out to be one, that is a boundary bug.
 
 ## What the engine reads
 
-Four files, at fixed paths relative to the repo root. Every one is optional, and
-absence degrades gracefully rather than failing the run — but the degradation is
-different in each case, and knowing which is which is the difference between a repo
-that is merely unconfigured and one that is silently unverified.
+Each contract lives at a fixed path relative to the repository root.
+The table lists what happens when a file is missing. Coverage is opt-in.
+An explicit coverage check requires its contract and both reports.
 
 | Path                        | Read by                                       | Absent means                                                                                                |
 | --------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| [`.sdlc/coverage.json`](#sdlccoveragejson) | `CoverageService` | The optional `coverage` command fails if invoked without its policy |
 | `.sdlc/environments.json`   | `SandboxDeployService`                        | Sandbox gate reports `blocked`, non-escalating — no deploy is attempted, and merges no longer imply deploys |
 | `.sdlc/verification.json`   | `VerificationService`                         | `test:` criteria degrade to `human-required`                                                                |
 | `.sdlc/surfaces.json`       | `EnvelopeGateService`, `SpecSynthesisService` | Any `forbiddenSurfaces` label is unresolvable, which is an envelope **breach**                              |
@@ -25,6 +25,7 @@ that is merely unconfigured and one that is silently unverified.
 ```mermaid
 graph LR
     subgraph "Consumer repo"
+        COV[".sdlc/coverage.json"]
         ENVJ[".sdlc/environments.json"]
         VERJ[".sdlc/verification.json"]
         SURJ[".sdlc/surfaces.json"]
@@ -32,12 +33,14 @@ graph LR
         SCRIPTS["scripts the contracts name<br/>deploy · health · verify"]
     end
     subgraph "Engine (schema owner)"
+        COVER[unit coverage check]
         SBX[sandbox gate]
         VERG[verification gate]
         ENVG[envelope gate]
         SYN[spec synthesis]
         REVG[reviewer gate]
     end
+    COV --> COVER
     ENVJ --> SBX
     SBX --> SCRIPTS
     VERJ --> VERG
@@ -46,6 +49,19 @@ graph LR
     SURJ --> SYN
     CHK --> REVG
 ```
+
+## `.sdlc/coverage.json`
+
+The `coverage` command compares two clean measured checkouts. The head
+policy selects tracked files in both revisions and defines critical paths,
+reasoned exclusions, report locations and integer thresholds per suite.
+It requires exact Git revisions and accepts Istanbul JSON or normalized
+hit locations. It emits counts for each metric and a list of failures per
+suite. CI must propagate the exit code. Missing evidence blocks the check.
+
+- [Version 1 JSON Schema](https://github.com/Rosetta-Foundation/rosetta_dev-scripts/blob/19d42df32dd66bc31c3601fc27b77dd0d9cebb8b/sdlc-workflow/docs/coverage.schema.json)
+- [Consumer guide and worked example](https://github.com/Rosetta-Foundation/rosetta_dev-scripts/blob/19d42df32dd66bc31c3601fc27b77dd0d9cebb8b/sdlc-workflow/docs/coverage.md)
+- [Foundation policy, adoption and audit](unit-coverage.md)
 
 ## `.sdlc/environments.json`
 
@@ -229,6 +245,7 @@ teach the engine about this repo's file.
    echoes `SDLC_SANDBOX_SHA`, then verify it _fails_ against a stale deploy — a
    health check that cannot fail is not a check.
 4. Optionally add `.sdlc/review-checklist.md`.
-5. Run one spec in shadow mode (`--shadow`) before enforce. Every gate runs and
+5. To adopt unit coverage, review `.sdlc/coverage.json` and run the command in a required CI job. Verify that a deliberately omitted source file blocks the job.
+6. Run one spec in shadow mode (`--shadow`) before enforce. Every gate runs and
    records; nothing merges. Read the verdicts and confirm the gates say what you
    expected about a diff you already understand.
