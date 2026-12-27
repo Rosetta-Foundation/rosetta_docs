@@ -21,6 +21,7 @@ consumes) and [ADR-0009](../ADR-0009-platform-boundary-mechanism-vs-policy.md)
 | [Data flow](data-flow.md)                       | How a PRD becomes a spec, tasks, PRs, verdicts, a merge, a sandbox deploy, and a Chronicle |
 | [Wake and escalation](wake-escalation.md)       | The durable wake inbox, `AGENT_LOOP_WAKE_*` sentinels, stop-hook re-entry, the daemon      |
 | [Chronicle artifacts](chronicle-artifacts.md)   | Payload schema of all nine `sdlc.*.v1` artifact types                                      |
+| [Unit coverage](unit-coverage.md) | Foundation coverage thresholds, repository audit and CI adoption |
 | [`.sdlc/` contracts](sdlc-contracts.md)         | The consumer-owned contract files, with JSON Schemas and worked examples                   |
 | [`state.json` schema](state-schema.md)          | Every field of run state, who writes it, and what reads it                                 |
 | [Agent roles](agent-roles.md)                   | The prompt-built agent roles that exist, distinguished from the ones that do not yet       |

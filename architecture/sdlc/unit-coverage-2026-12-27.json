@@ -1,0 +1,1131 @@
+{
+  "date": "2026-12-27",
+  "scope": "Measured suites only. See unit-coverage.md for exclusions and gaps.",
+  "revisions": {
+    "rosetta_docs": {
+      "head": "70c6dc82cd0bb7fcfea44f47da579e680ad5f99b",
+      "firstParent": "a1cd3bbae889235c9c701b9bc7366ba31838e0f6"
+    },
+    "rosetta_dev-scripts": {
+      "head": "af85412c198b9f39b0356d44f66fa9b71369f45e",
+      "firstParent": "e579850ed7994193404e7ec059673de4e60f9f21"
+    },
+    "rosetta_chronicle": {
+      "head": "a3da2d9ea10a88fc2fd796b08a8a1e6454eddfc8",
+      "firstParent": "b3e2781e473c587fa48bf4cc7236cf6e2f420f5c"
+    },
+    "rosetta_wayfinder": {
+      "head": "995158dd92064babff34640953fcfb2ce8891a3a",
+      "firstParent": "8dcd5a0f89775033a8ee5ff214da0b7449c4cf43"
+    },
+    "rosetta_cli": {
+      "head": "78d28d0e04bb402f15d1862a67ec56ab7a44eb31",
+      "firstParent": "60d5bd9603ad4af3916fdd18ff453beef1d96dc7"
+    },
+    "rosetta_ready_room": {
+      "head": "75414ff0e1d031378686ca645929f3136e732689",
+      "firstParent": "0a1c1476e2e1013106d5a0539151d0ba474e14cd"
+    }
+  },
+  "docs": {
+    "testsPassed": 5,
+    "counters": null
+  },
+  "survey": [
+    {
+      "repo": "rosetta_dev-scripts",
+      "pkg": "sdlc-workflow",
+      "critical": {
+        "statements": {
+          "covered": 163,
+          "total": 164
+        },
+        "branches": {
+          "covered": 72,
+          "total": 80
+        },
+        "functions": {
+          "covered": 26,
+          "total": 26
+        },
+        "lines": {
+          "covered": 157,
+          "total": 157
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 4062,
+          "total": 4149
+        },
+        "branches": {
+          "covered": 1850,
+          "total": 2035
+        },
+        "functions": {
+          "covered": 687,
+          "total": 701
+        },
+        "lines": {
+          "covered": 3843,
+          "total": 3909
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 4062,
+          "total": 4149
+        },
+        "branches": {
+          "covered": 1850,
+          "total": 2035
+        },
+        "functions": {
+          "covered": 687,
+          "total": 701
+        },
+        "lines": {
+          "covered": 3843,
+          "total": 3909
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 0,
+          "total": 0
+        },
+        "branches": {
+          "covered": 0,
+          "total": 0
+        },
+        "functions": {
+          "covered": 0,
+          "total": 0
+        },
+        "lines": {
+          "covered": 0,
+          "total": 0
+        }
+      },
+      "criticalPaths": [
+        "sdlc-workflow/src/services/{envelope,ci,reviewer}-gate.service.ts",
+        "sdlc-workflow/src/handlers/coverage.handler.ts",
+        "sdlc-workflow/src/repositories/coverage.repository.ts",
+        "sdlc-workflow/src/services/coverage.service.ts",
+        "sdlc-workflow/src/utils/coverage.ts"
+      ],
+      "files": 100,
+      "failures": [
+        "critical branches below 95%"
+      ],
+      "minimum": {
+        "overall": 90,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_dev-scripts",
+      "pkg": "team-setup",
+      "critical": {
+        "statements": {
+          "covered": 191,
+          "total": 191
+        },
+        "branches": {
+          "covered": 54,
+          "total": 54
+        },
+        "functions": {
+          "covered": 13,
+          "total": 13
+        },
+        "lines": {
+          "covered": 176,
+          "total": 176
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 576,
+          "total": 586
+        },
+        "branches": {
+          "covered": 221,
+          "total": 242
+        },
+        "functions": {
+          "covered": 42,
+          "total": 42
+        },
+        "lines": {
+          "covered": 536,
+          "total": 541
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 576,
+          "total": 586
+        },
+        "branches": {
+          "covered": 221,
+          "total": 242
+        },
+        "functions": {
+          "covered": 42,
+          "total": 42
+        },
+        "lines": {
+          "covered": 536,
+          "total": 541
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 0,
+          "total": 0
+        },
+        "branches": {
+          "covered": 0,
+          "total": 0
+        },
+        "functions": {
+          "covered": 0,
+          "total": 0
+        },
+        "lines": {
+          "covered": 0,
+          "total": 0
+        }
+      },
+      "criticalPaths": [
+        "team-setup/src/services/{clone,install,structure,verify}.service.ts"
+      ],
+      "files": 8,
+      "failures": [],
+      "minimum": {
+        "overall": 85,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_dev-scripts",
+      "pkg": "actions-run-list",
+      "critical": {
+        "statements": {
+          "covered": 57,
+          "total": 57
+        },
+        "branches": {
+          "covered": 34,
+          "total": 35
+        },
+        "functions": {
+          "covered": 7,
+          "total": 7
+        },
+        "lines": {
+          "covered": 53,
+          "total": 53
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 697,
+          "total": 713
+        },
+        "branches": {
+          "covered": 444,
+          "total": 471
+        },
+        "functions": {
+          "covered": 124,
+          "total": 125
+        },
+        "lines": {
+          "covered": 657,
+          "total": 668
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 697,
+          "total": 713
+        },
+        "branches": {
+          "covered": 444,
+          "total": 471
+        },
+        "functions": {
+          "covered": 124,
+          "total": 125
+        },
+        "lines": {
+          "covered": 657,
+          "total": 668
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 0,
+          "total": 0
+        },
+        "branches": {
+          "covered": 0,
+          "total": 0
+        },
+        "functions": {
+          "covered": 0,
+          "total": 0
+        },
+        "lines": {
+          "covered": 0,
+          "total": 0
+        }
+      },
+      "criticalPaths": [
+        "actions-run-list/src/utils/{extract-token,escape-html,dispatch-http}.ts",
+        "actions-run-list/src/handlers/run.handler.ts"
+      ],
+      "files": 17,
+      "failures": [],
+      "minimum": {
+        "overall": 90,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_dev-scripts",
+      "pkg": "team-setup/addi-merge-webhook",
+      "critical": {
+        "statements": {
+          "covered": 21,
+          "total": 21
+        },
+        "branches": {
+          "covered": 12,
+          "total": 12
+        },
+        "functions": {
+          "covered": 2,
+          "total": 2
+        },
+        "lines": {
+          "covered": 19,
+          "total": 19
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 95,
+          "total": 99
+        },
+        "branches": {
+          "covered": 36,
+          "total": 40
+        },
+        "functions": {
+          "covered": 12,
+          "total": 12
+        },
+        "lines": {
+          "covered": 91,
+          "total": 95
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 95,
+          "total": 99
+        },
+        "branches": {
+          "covered": 36,
+          "total": 40
+        },
+        "functions": {
+          "covered": 12,
+          "total": 12
+        },
+        "lines": {
+          "covered": 91,
+          "total": 95
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 0,
+          "total": 0
+        },
+        "branches": {
+          "covered": 0,
+          "total": 0
+        },
+        "functions": {
+          "covered": 0,
+          "total": 0
+        },
+        "lines": {
+          "covered": 0,
+          "total": 0
+        }
+      },
+      "criticalPaths": [
+        "team-setup/addi-merge-webhook/src/utils/{verify-signature,parse-tenant-path}.ts"
+      ],
+      "files": 7,
+      "failures": [],
+      "minimum": {
+        "overall": 90,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_chronicle",
+      "pkg": "",
+      "critical": {
+        "statements": {
+          "covered": 2162,
+          "total": 2217
+        },
+        "branches": {
+          "covered": 654,
+          "total": 713
+        },
+        "functions": {
+          "covered": 70,
+          "total": 70
+        },
+        "lines": {
+          "covered": 2162,
+          "total": 2217
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 19871,
+          "total": 20922
+        },
+        "branches": {
+          "covered": 3932,
+          "total": 4661
+        },
+        "functions": {
+          "covered": 609,
+          "total": 630
+        },
+        "lines": {
+          "covered": 19871,
+          "total": 20922
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 19284,
+          "total": 20333
+        },
+        "branches": {
+          "covered": 3844,
+          "total": 4560
+        },
+        "functions": {
+          "covered": 588,
+          "total": 609
+        },
+        "lines": {
+          "covered": 19284,
+          "total": 20333
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 587,
+          "total": 589
+        },
+        "branches": {
+          "covered": 88,
+          "total": 101
+        },
+        "functions": {
+          "covered": 21,
+          "total": 21
+        },
+        "lines": {
+          "covered": 587,
+          "total": 589
+        }
+      },
+      "criticalPaths": [
+        "src/**/{evidence-backup*,private-exclusive-file*,turn-origin*}.ts"
+      ],
+      "files": 114,
+      "failures": [
+        "overall branches below 85%",
+        "critical branches below 95%",
+        "changed branches below 90%"
+      ],
+      "minimum": {
+        "overall": 85,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_cli",
+      "pkg": "",
+      "critical": {
+        "statements": {
+          "covered": 892,
+          "total": 896
+        },
+        "branches": {
+          "covered": 217,
+          "total": 223
+        },
+        "functions": {
+          "covered": 37,
+          "total": 37
+        },
+        "lines": {
+          "covered": 892,
+          "total": 896
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 3652,
+          "total": 3686
+        },
+        "branches": {
+          "covered": 850,
+          "total": 872
+        },
+        "functions": {
+          "covered": 174,
+          "total": 174
+        },
+        "lines": {
+          "covered": 3652,
+          "total": 3686
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 3391,
+          "total": 3425
+        },
+        "branches": {
+          "covered": 754,
+          "total": 773
+        },
+        "functions": {
+          "covered": 165,
+          "total": 165
+        },
+        "lines": {
+          "covered": 3391,
+          "total": 3425
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 262,
+          "total": 262
+        },
+        "branches": {
+          "covered": 96,
+          "total": 99
+        },
+        "functions": {
+          "covered": 9,
+          "total": 9
+        },
+        "lines": {
+          "covered": 262,
+          "total": 262
+        }
+      },
+      "criticalPaths": [
+        "src/**/{archive,handoff,host}*.ts"
+      ],
+      "files": 17,
+      "failures": [
+        "branches regressed"
+      ],
+      "minimum": {
+        "overall": 90,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_cli",
+      "pkg": "prototype/bridge",
+      "critical": {
+        "statements": {
+          "covered": 185,
+          "total": 189
+        },
+        "branches": {
+          "covered": 79,
+          "total": 82
+        },
+        "functions": {
+          "covered": 27,
+          "total": 27
+        },
+        "lines": {
+          "covered": 179,
+          "total": 181
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 495,
+          "total": 500
+        },
+        "branches": {
+          "covered": 254,
+          "total": 261
+        },
+        "functions": {
+          "covered": 74,
+          "total": 74
+        },
+        "lines": {
+          "covered": 480,
+          "total": 483
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 495,
+          "total": 500
+        },
+        "branches": {
+          "covered": 254,
+          "total": 261
+        },
+        "functions": {
+          "covered": 74,
+          "total": 74
+        },
+        "lines": {
+          "covered": 480,
+          "total": 483
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 0,
+          "total": 0
+        },
+        "branches": {
+          "covered": 0,
+          "total": 0
+        },
+        "functions": {
+          "covered": 0,
+          "total": 0
+        },
+        "lines": {
+          "covered": 0,
+          "total": 0
+        }
+      },
+      "criticalPaths": [
+        "prototype/bridge/src/{AgentService,CursorAgentRepository,GrokRepository,utils/worker}.ts"
+      ],
+      "files": 8,
+      "failures": [],
+      "minimum": {
+        "overall": 90,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_wayfinder",
+      "pkg": "",
+      "critical": {
+        "statements": {
+          "covered": 389,
+          "total": 461
+        },
+        "branches": {
+          "covered": 268,
+          "total": 334
+        },
+        "functions": {
+          "covered": 56,
+          "total": 59
+        },
+        "lines": {
+          "covered": 343,
+          "total": 381
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 4551,
+          "total": 5178
+        },
+        "branches": {
+          "covered": 2169,
+          "total": 2648
+        },
+        "functions": {
+          "covered": 638,
+          "total": 719
+        },
+        "lines": {
+          "covered": 4017,
+          "total": 4417
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 401,
+          "total": 623
+        },
+        "branches": {
+          "covered": 101,
+          "total": 185
+        },
+        "functions": {
+          "covered": 80,
+          "total": 148
+        },
+        "lines": {
+          "covered": 352,
+          "total": 557
+        }
+      },
+      "changed": {
+        "statements": {
+          "covered": 4149,
+          "total": 4555
+        },
+        "branches": {
+          "covered": 2067,
+          "total": 2463
+        },
+        "functions": {
+          "covered": 558,
+          "total": 571
+        },
+        "lines": {
+          "covered": 3664,
+          "total": 3860
+        }
+      },
+      "criticalPaths": [
+        "src/ready-room/{repositories/document.repository,ui/paths,utils/image-paths}.ts"
+      ],
+      "files": 69,
+      "failures": [
+        "critical statements below 95%",
+        "critical functions below 95%",
+        "overall branches below 85%",
+        "critical branches below 95%",
+        "changed branches below 90%",
+        "critical lines below 95%"
+      ],
+      "minimum": {
+        "overall": 85,
+        "critical": 95,
+        "changed": 90
+      }
+    },
+    {
+      "repo": "rosetta_ready_room",
+      "pkg": "",
+      "critical": {
+        "statements": {
+          "covered": 257,
+          "total": 290
+        },
+        "branches": {
+          "covered": 344,
+          "total": 421
+        },
+        "functions": {
+          "covered": 38,
+          "total": 38
+        },
+        "lines": {
+          "covered": 231,
+          "total": 255
+        }
+      },
+      "overall": {
+        "statements": {
+          "covered": 495,
+          "total": 1681
+        },
+        "branches": {
+          "covered": 568,
+          "total": 1641
+        },
+        "functions": {
+          "covered": 82,
+          "total": 242
+        },
+        "lines": {
+          "covered": 450,
+          "total": 1483
+        }
+      },
+      "baseline": {
+        "statements": {
+          "covered": 495,
+          "total": 1681
+        },
+        "branches": {
+          "covered": 568,
+          "total": 1641
+        },
+        "functions": {
+          "covered": 82,
+          "total": 242
+        },
+        "lines": {
+          "covered": 450,
+          "total": 1483
+        }
+      },
+      "changed": null,
+      "criticalPaths": [
+        "dist/{room-service,room-handler,guest-directory}.js"
+      ],
+      "files": 19,
+      "failures": [
+        "overall statements below 85%",
+        "critical statements below 95%",
+        "overall functions below 85%",
+        "overall branches below 85%",
+        "critical branches below 95%",
+        "overall lines below 85%",
+        "critical lines below 95%"
+      ],
+      "minimum": {
+        "overall": 85,
+        "critical": 95,
+        "changed": 90
+      }
+    }
+  ],
+  "pilot": {
+    "base": "af85412c198b9f39b0356d44f66fa9b71369f45e",
+    "head": "19d42df32dd66bc31c3601fc27b77dd0d9cebb8b",
+    "results": [
+      {
+        "suite": "sdlc-workflow",
+        "baseline": {
+          "statements": {
+            "covered": 4062,
+            "total": 4149
+          },
+          "branches": {
+            "covered": 1850,
+            "total": 2035
+          },
+          "functions": {
+            "covered": 687,
+            "total": 701
+          },
+          "lines": {
+            "covered": 3843,
+            "total": 3909
+          }
+        },
+        "overall": {
+          "statements": {
+            "covered": 4247,
+            "total": 4334
+          },
+          "branches": {
+            "covered": 1969,
+            "total": 2148
+          },
+          "functions": {
+            "covered": 729,
+            "total": 743
+          },
+          "lines": {
+            "covered": 4012,
+            "total": 4078
+          }
+        },
+        "critical": {
+          "statements": {
+            "covered": 348,
+            "total": 349
+          },
+          "branches": {
+            "covered": 191,
+            "total": 193
+          },
+          "functions": {
+            "covered": 68,
+            "total": 68
+          },
+          "lines": {
+            "covered": 326,
+            "total": 326
+          }
+        },
+        "changed": {
+          "statements": {
+            "covered": 185,
+            "total": 185
+          },
+          "branches": {
+            "covered": 113,
+            "total": 113
+          },
+          "functions": {
+            "covered": 42,
+            "total": 42
+          },
+          "lines": {
+            "covered": 169,
+            "total": 169
+          }
+        },
+        "failures": []
+      },
+      {
+        "suite": "team-setup",
+        "baseline": {
+          "statements": {
+            "covered": 576,
+            "total": 586
+          },
+          "branches": {
+            "covered": 221,
+            "total": 242
+          },
+          "functions": {
+            "covered": 42,
+            "total": 42
+          },
+          "lines": {
+            "covered": 536,
+            "total": 541
+          }
+        },
+        "overall": {
+          "statements": {
+            "covered": 576,
+            "total": 586
+          },
+          "branches": {
+            "covered": 221,
+            "total": 242
+          },
+          "functions": {
+            "covered": 42,
+            "total": 42
+          },
+          "lines": {
+            "covered": 536,
+            "total": 541
+          }
+        },
+        "critical": {
+          "statements": {
+            "covered": 191,
+            "total": 191
+          },
+          "branches": {
+            "covered": 54,
+            "total": 54
+          },
+          "functions": {
+            "covered": 13,
+            "total": 13
+          },
+          "lines": {
+            "covered": 176,
+            "total": 176
+          }
+        },
+        "changed": {
+          "statements": {
+            "covered": 0,
+            "total": 0
+          },
+          "branches": {
+            "covered": 0,
+            "total": 0
+          },
+          "functions": {
+            "covered": 0,
+            "total": 0
+          },
+          "lines": {
+            "covered": 0,
+            "total": 0
+          }
+        },
+        "failures": []
+      },
+      {
+        "suite": "actions-run-list",
+        "baseline": {
+          "statements": {
+            "covered": 697,
+            "total": 713
+          },
+          "branches": {
+            "covered": 444,
+            "total": 471
+          },
+          "functions": {
+            "covered": 124,
+            "total": 125
+          },
+          "lines": {
+            "covered": 657,
+            "total": 668
+          }
+        },
+        "overall": {
+          "statements": {
+            "covered": 697,
+            "total": 713
+          },
+          "branches": {
+            "covered": 444,
+            "total": 471
+          },
+          "functions": {
+            "covered": 124,
+            "total": 125
+          },
+          "lines": {
+            "covered": 657,
+            "total": 668
+          }
+        },
+        "critical": {
+          "statements": {
+            "covered": 57,
+            "total": 57
+          },
+          "branches": {
+            "covered": 34,
+            "total": 35
+          },
+          "functions": {
+            "covered": 7,
+            "total": 7
+          },
+          "lines": {
+            "covered": 53,
+            "total": 53
+          }
+        },
+        "changed": {
+          "statements": {
+            "covered": 0,
+            "total": 0
+          },
+          "branches": {
+            "covered": 0,
+            "total": 0
+          },
+          "functions": {
+            "covered": 0,
+            "total": 0
+          },
+          "lines": {
+            "covered": 0,
+            "total": 0
+          }
+        },
+        "failures": []
+      },
+      {
+        "suite": "team-setup/addi-merge-webhook",
+        "baseline": {
+          "statements": {
+            "covered": 95,
+            "total": 99
+          },
+          "branches": {
+            "covered": 36,
+            "total": 40
+          },
+          "functions": {
+            "covered": 12,
+            "total": 12
+          },
+          "lines": {
+            "covered": 91,
+            "total": 95
+          }
+        },
+        "overall": {
+          "statements": {
+            "covered": 95,
+            "total": 99
+          },
+          "branches": {
+            "covered": 36,
+            "total": 40
+          },
+          "functions": {
+            "covered": 12,
+            "total": 12
+          },
+          "lines": {
+            "covered": 91,
+            "total": 95
+          }
+        },
+        "critical": {
+          "statements": {
+            "covered": 21,
+            "total": 21
+          },
+          "branches": {
+            "covered": 12,
+            "total": 12
+          },
+          "functions": {
+            "covered": 2,
+            "total": 2
+          },
+          "lines": {
+            "covered": 19,
+            "total": 19
+          }
+        },
+        "changed": {
+          "statements": {
+            "covered": 0,
+            "total": 0
+          },
+          "branches": {
+            "covered": 0,
+            "total": 0
+          },
+          "functions": {
+            "covered": 0,
+            "total": 0
+          },
+          "lines": {
+            "covered": 0,
+            "total": 0
+          }
+        },
+        "failures": []
+      }
+    ]
+  }
+}
